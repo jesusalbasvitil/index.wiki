@@ -15,6 +15,6 @@ Sólo en las inmediaciones del tramo final, medio escondido bajo el pinar de rep
 
 2..y cubiertos de un espeso manto verde pálido de capitanas (Salsola kali) y ocultas entre ellas, un bando de una veintena de torcaces.
 
-It have been left behind many hot days that have erased almost all traces of last spring. Of the dry lands that occur along the track of #BarrancoDelPlatero, some abandoned, without even harvesting. With their wheats folded by the weight. Others, already worked ..and covered with a thick pale green mantle of #Salsola kali and hidden among them, an about twenty wood pigeons.
+`It have been left behind many hot days that have erased almost all traces of last spring. Of the dry lands that occur along the track of #BarrancoDelPlatero, some abandoned, without even harvesting. With their wheats folded by the weight. Others, already worked ..and covered with a thick pale green mantle of #Salsola kali and hidden among them, an about twenty wood pigeons.`
 
 3 El barranco asciende y se estrecha, las laderas ganan pendiente, así como el romeral; salpicado con algún ejemplar raro de #Ononis tridentata, donde han quedado enganchados los restos de las capitanas del año pasado. Ahí se quedarán, pudriéndose sin prisa.
